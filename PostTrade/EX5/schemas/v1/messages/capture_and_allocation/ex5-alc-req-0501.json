@@ -51,7 +51,6 @@
   "required": [
     "reportType",
     "participantIdentification",
-    "accountIdentification",
     "tradeDate"
   ],
   "additionalProperties": false,
